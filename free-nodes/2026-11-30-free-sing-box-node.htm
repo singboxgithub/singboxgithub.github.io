@@ -285,28 +285,9 @@ A：若配置了加密传输通道（如VLESS + TLS + XTLS + Reality），PP是�
 <div class="clearfix"></div>
 <div class="col-md-12 mt-5">
         <p>上一个：<a href="/free-nodes/sing-box-node-share-2026-11-29.htm">11月29日 | SingBox每天更新19.4M/S免费节点链接地址分享</a></p>
+        <p>下一个：<a href="/free-nodes/free-high-speed-nodes-2026-12-1.htm">12月1日 | SingBox每天更新18.9M/S免费节点链接地址分享</a></p>
     </div>
 <h4>FAQ</h4>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Clash 如何防止规则文件冲突导致分流异常？</h5></div>
-    <div class="panel-body">
-        合理组织规则顺序，将更具体的规则放在前面，通配规则放在末尾；使用 rule-providers 分离不同来源的规则，避免重复条目，并在变更后使用日志或 debug 模式检验分流是否按预期生效。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>V2Ray 的 WebSocket + TLS 配置有哪些优势？</h5></div>
-    <div class="panel-body">
-        WebSocket + TLS 可以伪装成普通 HTTPS 流量，增强抗封锁能力。适合高封锁环境，结合域名伪装和策略组，可实现高安全性和稳定的网络访问体验。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Trojan-Go 与 Trojan 有何不同？</h5></div>
-    <div class="panel-body">
-        Trojan-Go 是 Trojan 的分支版本，支持多路复用、QUIC、WebSocket 等新特性。它在兼容性和性能上都有显著提升，适合与现代客户端（如 Clash Meta、Sing-box）搭配使用。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Mellow TUN 模式如何拦截全局流量？</h5></div>
-    <div class="panel-body">
-        TUN 模式会拦截系统 IP 层的所有流量，实现全局代理。相比 SOCKS5 只影响部分应用，TUN 可以覆盖游戏、视频和浏览器等所有流量，提高科学上网体验的全面性。<hr />    </div>
-</div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Sing-box 的自定义 outbound 功能有什么用？</h5></div>
     <div class="panel-body">
@@ -318,9 +299,19 @@ A：若配置了加密传输通道（如VLESS + TLS + XTLS + Reality），PP是�
         Mihomo 可以管理大量节点，理论上没有固定上限。通过策略组和节点分类，用户可以轻松管理数百个节点，同时进行测速和自动切换。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>WinXray 的测速功能不显示结果怎么办？</h5></div>
+    <div class="panel-heading"><h5>V2Ray 的 WebSocket + TLS 配置有哪些优势？</h5></div>
     <div class="panel-body">
-        测速依赖于节点响应时间与服务器网络质量。若测速为空白，请检查系统时间同步、网络防火墙及代理端口设置是否正确；也可更新到最新版本修复已知测速模块异常问题。<hr />    </div>
+        WebSocket + TLS 可以伪装成普通 HTTPS 流量，增强抗封锁能力。适合高封锁环境，结合域名伪装和策略组，可实现高安全性和稳定的网络访问体验。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Clash 如何防止规则文件冲突导致分流异常？</h5></div>
+    <div class="panel-body">
+        合理组织规则顺序，将更具体的规则放在前面，通配规则放在末尾；使用 rule-providers 分离不同来源的规则，避免重复条目，并在变更后使用日志或 debug 模式检验分流是否按预期生效。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Trojan-Go 与 Trojan 有何不同？</h5></div>
+    <div class="panel-body">
+        Trojan-Go 是 Trojan 的分支版本，支持多路复用、QUIC、WebSocket 等新特性。它在兼容性和性能上都有显著提升，适合与现代客户端（如 Clash Meta、Sing-box）搭配使用。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>VMess MUX 功能如何改善短连接延迟？</h5></div>
@@ -328,14 +319,24 @@ A：若配置了加密传输通道（如VLESS + TLS + XTLS + Reality），PP是�
         VMess MUX 多路复用可以将多个短连接共享同一 TCP 或 QUIC 隧道，减少重复握手和连接延迟，特别适合游戏、即时通讯或频繁请求的场景，有效提升响应速度。<hr />    </div>
 </div>
 <div class="panel panel-default">
+    <div class="panel-heading"><h5>Clash 的 Rule Provider 功能是干什么的？</h5></div>
+    <div class="panel-body">
+        Rule Provider 是 Clash 的规则订阅机制，它可以通过远程 URL 自动更新分流规则文件。这样用户无需手动修改本地配置，就能保持规则同步更新，例如广告过滤或流媒体分流。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Mellow TUN 模式如何拦截全局流量？</h5></div>
+    <div class="panel-body">
+        TUN 模式会拦截系统 IP 层的所有流量，实现全局代理。相比 SOCKS5 只影响部分应用，TUN 可以覆盖游戏、视频和浏览器等所有流量，提高科学上网体验的全面性。<hr />    </div>
+</div>
+<div class="panel panel-default">
     <div class="panel-heading"><h5>Clash 的节点健康检测如何工作？</h5></div>
     <div class="panel-body">
         Clash 会定期对每个节点进行延迟和丢包率测试，并根据结果标记节点健康状态。结合策略组，可以自动切换到最优节点，避免访问高延迟或失效节点，提高整体网络稳定性和效率。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Clash 的 Rule Provider 功能是干什么的？</h5></div>
+    <div class="panel-heading"><h5>WinXray 的测速功能不显示结果怎么办？</h5></div>
     <div class="panel-body">
-        Rule Provider 是 Clash 的规则订阅机制，它可以通过远程 URL 自动更新分流规则文件。这样用户无需手动修改本地配置，就能保持规则同步更新，例如广告过滤或流媒体分流。    </div>
+        测速依赖于节点响应时间与服务器网络质量。若测速为空白，请检查系统时间同步、网络防火墙及代理端口设置是否正确；也可更新到最新版本修复已知测速模块异常问题。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -384,16 +385,16 @@ A：若配置了加密传输通道（如VLESS + TLS + XTLS + Reality），PP是�
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-11-11.htm" title="11月11日 | SingBox每天更新18M/S免费节点链接地址分享">11月11日 | SingBox每天更新18M/S免费节点链接地址分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-10-today-sing-box-node.htm" title="11月10日 | SingBox每天更新22.6M/S免费节点链接地址分享">11月10日 | SingBox每天更新22.6M/S免费节点链接地址分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-15.htm" title="11月15日 | SingBox每天更新22.5M/S免费节点链接地址分享">11月15日 | SingBox每天更新22.5M/S免费节点链接地址分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-26-node-share.htm" title="11月26日 | SingBox每天更新18.6M/S免费节点链接地址分享">11月26日 | SingBox每天更新18.6M/S免费节点链接地址分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-11-21.htm" title="11月21日 | SingBox每天更新19.1M/S免费节点链接地址分享">11月21日 | SingBox每天更新19.1M/S免费节点链接地址分享</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/2026-11-4-node-share.htm" title="11月4日 | SingBox每天更新22.7M/S免费节点链接地址分享">11月4日 | SingBox每天更新22.7M/S免费节点链接地址分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-16-today-sing-box-node.htm" title="10月16日 | SingBox每天更新19.8M/S免费节点链接地址分享">10月16日 | SingBox每天更新19.8M/S免费节点链接地址分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-11-27.htm" title="11月27日 | SingBox每天更新22.5M/S免费节点链接地址分享">11月27日 | SingBox每天更新22.5M/S免费节点链接地址分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-26-free-node-subscribe.htm" title="10月26日 | SingBox每天更新19.9M/S免费节点链接地址分享">10月26日 | SingBox每天更新19.9M/S免费节点链接地址分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-14-sing-box-github.htm" title="11月14日 | SingBox每天更新20.2M/S免费节点链接地址分享">11月14日 | SingBox每天更新20.2M/S免费节点链接地址分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-10-31.htm" title="10月31日 | SingBox每天更新18.7M/S免费节点链接地址分享">10月31日 | SingBox每天更新18.7M/S免费节点链接地址分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/sing-box-node-github-2026-11-3.htm" title="11月3日 | SingBox每天更新19.3M/S免费节点链接地址分享">11月3日 | SingBox每天更新19.3M/S免费节点链接地址分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-22-free-sing-box-node.htm" title="11月22日 | SingBox每天更新20.5M/S免费节点链接地址分享">11月22日 | SingBox每天更新20.5M/S免费节点链接地址分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-18-node-share.htm" title="11月18日 | SingBox每天更新18.7M/S免费节点链接地址分享">11月18日 | SingBox每天更新18.7M/S免费节点链接地址分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-9.htm" title="11月9日 | SingBox每天更新22.6M/S免费节点链接地址分享">11月9日 | SingBox每天更新22.6M/S免费节点链接地址分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-11-13.htm" title="11月13日 | SingBox每天更新20.9M/S免费节点链接地址分享">11月13日 | SingBox每天更新20.9M/S免费节点链接地址分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-12-node-share.htm" title="11月12日 | SingBox每天更新19.7M/S免费节点链接地址分享">11月12日 | SingBox每天更新19.7M/S免费节点链接地址分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/latest-sing-box-node-2026-11-5.htm" title="11月5日 | SingBox每天更新19.3M/S免费节点链接地址分享">11月5日 | SingBox每天更新19.3M/S免费节点链接地址分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-16-node-share.htm" title="11月16日 | SingBox每天更新19.3M/S免费节点链接地址分享">11月16日 | SingBox每天更新19.3M/S免费节点链接地址分享</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -405,10 +406,10 @@ A：若配置了加密传输通道（如VLESS + TLS + XTLS + Reality），PP是�
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">28</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
+                <h4><span class="badge" style="float: right;">7</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
             </li>
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
+                <h4><span class="badge" style="float: right;">25</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
             </li>
                     </ul>
     </div>
