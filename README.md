@@ -1,4 +1,4 @@
-# 12月7日 | SingBox每天更新20.3M/S免费节点链接地址分享  更新时间 2026-12-07 10:49:15
+# 12月14日 | SingBox每天更新21.8M/S免费节点链接地址分享  更新时间 2026-12-14 10:55:39
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://singboxgithub.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://singboxgithub.github.io/uploads/2026/12/0-20261207.yaml
-- https://singboxgithub.github.io/uploads/2026/12/1-20261207.yaml
-- https://singboxgithub.github.io/uploads/2026/12/2-20261207.yaml
-- https://singboxgithub.github.io/uploads/2026/12/3-20261207.yaml
-- https://singboxgithub.github.io/uploads/2026/12/4-20261207.yaml
+- https://singboxgithub.github.io/uploads/2026/12/0-20261214.yaml
+- https://singboxgithub.github.io/uploads/2026/12/1-20261214.yaml
+- https://singboxgithub.github.io/uploads/2026/12/2-20261214.yaml
+- https://singboxgithub.github.io/uploads/2026/12/3-20261214.yaml
+- https://singboxgithub.github.io/uploads/2026/12/4-20261214.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://singboxgithub.github.io/uploads/2026/12/0-20261207.txt
-- https://singboxgithub.github.io/uploads/2026/12/1-20261207.txt
-- https://singboxgithub.github.io/uploads/2026/12/2-20261207.txt
-- https://singboxgithub.github.io/uploads/2026/12/3-20261207.txt
-- https://singboxgithub.github.io/uploads/2026/12/4-20261207.txt
+- https://singboxgithub.github.io/uploads/2026/12/0-20261214.txt
+- https://singboxgithub.github.io/uploads/2026/12/1-20261214.txt
+- https://singboxgithub.github.io/uploads/2026/12/2-20261214.txt
+- https://singboxgithub.github.io/uploads/2026/12/3-20261214.txt
+- https://singboxgithub.github.io/uploads/2026/12/4-20261214.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://singboxgithub.github.io/uploads/2026/12/20261207.json
+- https://singboxgithub.github.io/uploads/2026/12/20261214.json
 
 ## 更多Clash节点订阅 ：
 
